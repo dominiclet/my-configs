@@ -26,7 +26,9 @@ local function exit_resize_mode()
 end
 
 local function vert_resize(larger)
-    if (larger) then
+    if (vim.g.vscode) then
+        require('vscode').action(larger and 'workbench.action.increaseViewWidth' or 'workbench.action.decreaseViewWidth')
+    elseif (larger) then
         vim.cmd("vertical resize +2<CR>")
     else
         vim.cmd("vertical resize -2<CR>")
@@ -36,7 +38,9 @@ local function vert_resize(larger)
 end
 
 local function horizontal_resize(larger)
-    if (larger) then
+    if (vim.g.vscode) then
+        require('vscode').action(larger and 'workbench.action.increaseViewHeight' or 'workbench.action.decreaseViewHeight')
+    elseif (larger) then
         vim.cmd("resize +2<CR>")
     else
         vim.cmd("resize -2<CR>")

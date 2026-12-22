@@ -29,20 +29,11 @@ end
 
 -- Remove search highlighting
 map('n', '<C-n>', '<cmd>nohl<cr>')
--- Tab navigation
-map('n', 'te', '<cmd>tab split<cr>')
-map('n', 'tn', '<cmd>tabnext<cr>')
-map('n', 'tp', '<cmd>tabprev<cr>')
 
 map('i', 'jk', '<esc>')
 
 map({ 'n', 'v' }, 'H', '^')
 map({ 'n', 'v' }, 'L', '$')
-
--- Quickfix list
-map('n', 'zj', '<cmd>cnext<cr>')
-map('n', 'zk', '<cmd>cprev<cr>')
-map('n', 'zc', '<cmd>cclose<cr>')
 
 -- Easier save and quit
 map('n', '<leader>w', '<cmd>w<cr>')
