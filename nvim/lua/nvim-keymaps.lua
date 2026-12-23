@@ -2,7 +2,7 @@
 -- VSCode equivalents live in vscode-keymaps.lua
 
 -- Tab navigation
-map('n', 'te', '<cmd>tab split<cr>')
+map('n', 'te', '<cmd>tabnew<cr>')
 map('n', 'tn', '<cmd>tabnext<cr>')
 map('n', 'tp', '<cmd>tabprev<cr>')
 
